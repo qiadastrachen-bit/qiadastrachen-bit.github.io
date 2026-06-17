@@ -1,0 +1,136 @@
+{
+  "site": {
+    "name": "陈锦彤",
+    "tagline": "AI Agent · RAG · AI Native 全栈实践者",
+    "subtitle": "北京邮电大学 · 智能交互设计 · 2028 届",
+    "about": "聚焦 AI Agent 与 RAG 产品化。独立完成桌面自动化 Agent、AI Native 全栈 Web 产品 zicodo，以及两个垂直领域知识库。熟悉从场景定义、架构设计到工程落地与 Demo 验证的完整链路。",
+    "stats": [
+      { "label": "核心项目", "value": "4" },
+      { "label": "在线体验", "value": "2" },
+      { "label": "敦煌向量块", "value": "719" },
+      { "label": "知识库", "value": "2" }
+    ],
+    "skills": [
+      "AI Agent",
+      "RAG",
+      "VLM",
+      "Vue 3",
+      "Python",
+      "Docker",
+      "Cursor",
+      "交互设计"
+    ],
+    "contact": {
+      "email": "15346897960@163.com",
+      "github": "https://github.com/qiadastrachen-bit",
+      "resume": "assets/resume.pdf",
+      "availability": "北京 onsite · 6.29 到岗 · 5天/周 · 6个月"
+    }
+  },
+  "projects": [
+    {
+      "id": "larker",
+      "order": 1,
+      "title": "Larker",
+      "subtitle": "飞书桌面自动化 Agent",
+      "period": "2026.04 - 至今",
+      "tags": ["Agent", "VLM", "飞书 CUA"],
+      "pitch": "在无 DOM 的飞书 Windows 客户端上，用截图 + 视觉理解 + 键鼠模拟，完成搜索联系人、打开会话并发送消息。",
+      "highlights": [
+        "OpenCV + VLM 双轨定位：模板匹配 + 语义理解，适配封闭桌面客户端",
+        "固定坐标 Demo 3/3 通过；VLM 模式持续优化中",
+        "CLI 驱动 + 分步截图 / JSON·MD 报告，便于复盘与回归"
+      ],
+      "cover": "assets/images/larker-cover.png",
+      "video": {
+        "type": "local",
+        "src": "assets/videos/larker.mp4",
+        "poster": "assets/images/larker-cover.png",
+        "fallbackUrl": "https://dcnuwgjih78n.feishu.cn/wiki/RhXdwWuupiS0g1kNrgtc8ukFnld"
+      },
+      "links": {
+        "github": "https://github.com/qiadastrachen-bit/larker",
+        "demo": "",
+        "docs": "https://dcnuwgjih78n.feishu.cn/wiki/RhXdwWuupiS0g1kNrgtc8ukFnld"
+      }
+    },
+    {
+      "id": "zicodo",
+      "order": 2,
+      "title": "字灵 zicodo",
+      "subtitle": "日程打卡 · 汉字精灵 · 轻量组队",
+      "period": "2025.10 - 至今",
+      "tags": ["AI Native", "PWA", "全栈"],
+      "pitch": "日程打卡 + 汉字精灵 AI 陪伴 + 轻量组队，PWA 可安装、可离线试用、登录即云同步的一体化 Web App。",
+      "highlights": [
+        "Express + SQLite · Docker Compose · 生产体验服已上线",
+        "零注册可试用 · 登录后任务与偏好云同步 · 打卡积分 + 字灵陪伴语",
+        "邀请码组队 · 共享任务与 team_feed · 字灵页 iframe + postMessage"
+      ],
+      "cover": "assets/images/zicodo-cover.png",
+      "video": {
+        "type": "local",
+        "src": "",
+        "poster": "assets/images/zicodo-cover.png",
+        "fallbackUrl": "https://dcnuwgjih78n.feishu.cn/wiki/Pdm2w75sAiG3RPkBaC4cemUTnKd"
+      },
+      "links": {
+        "github": "https://github.com/qiadastrachen-bit/zicodo",
+        "demo": "http://120.53.11.84",
+        "docs": "https://dcnuwgjih78n.feishu.cn/wiki/Pdm2w75sAiG3RPkBaC4cemUTnKd"
+      }
+    },
+    {
+      "id": "dunhuang",
+      "order": 3,
+      "title": "敦煌文化遗产知识库",
+      "subtitle": "藻井纹样 RAG 问答",
+      "period": "2025.06 - 至今",
+      "tags": ["RAG", "知识库", "Flask"],
+      "pitch": "面向敦煌藻井纹样研究的 RAG 智能问答平台，33 篇学术文献 · 719 向量块，每条回答可追溯来源。",
+      "highlights": [
+        "PDF 解析 → 分块 → MiniLM 向量检索 → 检索摘要 / AI 生成双模式",
+        "Flask + demo.html 敦煌视觉界面 · HF Docker 公网可访问",
+        "33 篇文献入库 · 719 语义块 · /api/status 健康检查已通过"
+      ],
+      "cover": "assets/images/dunhuang-cover.png",
+      "video": {
+        "type": "local",
+        "src": "assets/videos/dunhuang.mp4",
+        "poster": "assets/images/dunhuang-cover.png",
+        "fallbackUrl": "https://dcnuwgjih78n.feishu.cn/wiki/WvbXwYEFqidoawkbWP8cCMX5nie"
+      },
+      "links": {
+        "github": "https://github.com/qiadastrachen-bit/dunhuang-ai-knowledge-base",
+        "demo": "https://huggingface.co/spaces/Mrianda/dunhuang-knowledge-base",
+        "docs": "https://dcnuwgjih78n.feishu.cn/wiki/WvbXwYEFqidoawkbWP8cCMX5nie"
+      }
+    },
+    {
+      "id": "junyao",
+      "order": 4,
+      "title": "设计史知识库 · 钧窑",
+      "subtitle": "全链路本地化 RAG",
+      "period": "2025.10 - 至今",
+      "tags": ["RAG", "Ollama", "Docker"],
+      "pitch": "钧窑主题垂直知识库，Ollama + ChromaDB 零云 API 依赖，Docker Compose 一键部署。",
+      "highlights": [
+        "自研 Ollama Embedding 适配层，解决 LlamaIndex 兼容问题",
+        "23 篇文献 · Top-3 + refine 检索策略",
+        "支持 PDF / MD / DOCX 多格式导入"
+      ],
+      "cover": "assets/images/junyao-cover.png",
+      "video": {
+        "type": "local",
+        "src": "",
+        "poster": "assets/images/junyao-cover.png",
+        "fallbackUrl": ""
+      },
+      "links": {
+        "github": "https://github.com/qiadastrachen-bit/design-history-kb-junyao",
+        "demo": "",
+        "docs": ""
+      }
+    }
+  ]
+}
